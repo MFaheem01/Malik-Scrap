@@ -191,17 +191,11 @@ export default function ServicesPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
 
-                  {service.badge && (
-                    <div className="absolute top-3 left-3 bg-orange-600 text-white text-[11px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider shadow-md">
-                      {service.badge}
-                    </div>
-                  )}
-
                   <div className="absolute bottom-3 left-4 right-4">
-                    <span className="text-[11px] font-semibold text-orange-300 uppercase tracking-wider block">
+                    <span className="text-[11px] font-semibold text-orange-300 uppercase tracking-wider block mb-0.5">
                       {service.category}
                     </span>
-                    <h3 className="text-lg font-bold text-white drop-shadow-xs leading-snug">
+                    <h3 className="text-lg font-bold text-white drop-shadow-xs leading-snug line-clamp-2 min-h-[3.1rem] flex items-end">
                       {service.title}
                     </h3>
                   </div>

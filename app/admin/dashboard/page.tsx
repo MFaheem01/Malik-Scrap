@@ -30,6 +30,8 @@ import {
   Navigation,
   Menu,
   Clock,
+  Database,
+  Download,
 } from 'lucide-react';
 import { Button } from '@/client/components/ui/button';
 import {
@@ -77,7 +79,7 @@ import { ServiceItem, BlogPost, ContactInfo, ConsultationLead, ScrapPrice } from
 export default function AdminDashboardPage() {
   const router = useRouter();
 
-  const [activeTab, setActiveTab] = useState<'overview' | 'services' | 'prices' | 'blogs' | 'media' | 'contact' | 'leads' | 'security'>('overview');
+  const [activeTab, setActiveTab] = useState<'overview' | 'services' | 'prices' | 'blogs' | 'media' | 'contact' | 'leads' | 'data' | 'security'>('overview');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
@@ -595,6 +597,25 @@ export default function AdminDashboardPage() {
           <span>Scrap Offers & Leads</span>
         </div>
         <Badge variant="orange">{consultations.length}</Badge>
+      </button>
+
+      <button
+        onClick={() => {
+          setActiveTab('data');
+          onSelect?.();
+        }}
+        className={`w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-semibold cursor-pointer text-left transition-all ${activeTab === 'data'
+            ? 'bg-orange-600 text-white shadow-sm'
+            : isDark
+              ? 'text-slate-300 hover:text-white hover:bg-slate-800/80'
+              : 'text-slate-700 hover:bg-slate-100'
+          }`}
+      >
+        <div className="flex items-center gap-3">
+          <Database className="w-4 h-4" />
+          <span>Data</span>
+        </div>
+        <Badge variant="outline">JSON</Badge>
       </button>
 
       <div className={`pt-4 border-t ${isDark ? 'border-slate-800' : 'border-slate-100'} mt-4`}>
@@ -1868,7 +1889,142 @@ export default function AdminDashboardPage() {
             </div>
           )}
 
-          {/* TAB 8: SECURITY */}
+          {/* TAB 8: DATA */}
+          {activeTab === 'data' && (
+            <div className="space-y-6">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <h2 className="text-xl font-bold text-slate-900">Website &amp; Database Data</h2>
+                  <p className="text-xs text-slate-500">
+                    Inspect live MongoDB collections, export JSON backups, and verify stored records
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-2">
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    onClick={() => loadAllData().then(() => showToast('Database records refreshed'))}
+                    className="flex items-center gap-1.5 text-xs cursor-pointer"
+                  >
+                    <RefreshCw className="w-3.5 h-3.5" />
+                    <span>Refresh Data</span>
+                  </Button>
+
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    onClick={() => {
+                      const payload = JSON.stringify(
+                        { services, prices, blogs, contact, consultations },
+                        null,
+                        2
+                      );
+                      navigator.clipboard.writeText(payload);
+                      showToast('All database JSON copied to clipboard');
+                    }}
+                    className="flex items-center gap-1.5 text-xs cursor-pointer"
+                  >
+                    <Copy className="w-3.5 h-3.5" />
+                    <span>Copy JSON</span>
+                  </Button>
+
+                  <Button
+                    size="sm"
+                    onClick={() => {
+                      const payload = JSON.stringify(
+                        { services, prices, blogs, contact, consultations },
+                        null,
+                        2
+                      );
+                      const blob = new Blob([payload], { type: 'application/json' });
+                      const url = URL.createObjectURL(blob);
+                      const a = document.createElement('a');
+                      a.href = url;
+                      a.download = `malik-scrap-data-${new Date().toISOString().slice(0, 10)}.json`;
+                      a.click();
+                      URL.revokeObjectURL(url);
+                      showToast('Database backup exported as JSON');
+                    }}
+                    className="flex items-center gap-1.5 text-xs bg-orange-600 hover:bg-orange-700 text-white cursor-pointer"
+                  >
+                    <Download className="w-3.5 h-3.5" />
+                    <span>Export JSON</span>
+                  </Button>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                <Card>
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-xs font-medium text-slate-500">Services</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <div className="text-2xl font-bold text-slate-900">{services.length}</div>
+                    <p className="text-[11px] text-slate-500">Scrap items</p>
+                  </CardContent>
+                </Card>
+
+                <Card>
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-xs font-medium text-slate-500">Buying Rates</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <div className="text-2xl font-bold text-slate-900">{prices.length}</div>
+                    <p className="text-[11px] text-slate-500">Price entries</p>
+                  </CardContent>
+                </Card>
+
+                <Card>
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-xs font-medium text-slate-500">Blog Guides</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <div className="text-2xl font-bold text-slate-900">{blogs.length}</div>
+                    <p className="text-[11px] text-slate-500">Published articles</p>
+                  </CardContent>
+                </Card>
+
+                <Card>
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-xs font-medium text-slate-500">Leads / Offers</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <div className="text-2xl font-bold text-orange-600">{consultations.length}</div>
+                    <p className="text-[11px] text-slate-500">Customer inquiries</p>
+                  </CardContent>
+                </Card>
+
+                <Card>
+                  <CardHeader className="pb-2">
+                    <CardTitle className="text-xs font-medium text-slate-500">Contact Info</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <div className="text-sm font-bold text-emerald-600">
+                      {contact ? 'Configured' : 'Not Loaded'}
+                    </div>
+                    <p className="text-[11px] text-slate-500 truncate">{contact?.phone || '-'}</p>
+                  </CardContent>
+                </Card>
+              </div>
+
+              <Card>
+                <CardHeader>
+                  <CardTitle className="text-sm font-bold">Live Database Snapshot (JSON)</CardTitle>
+                  <CardDescription className="text-xs">
+                    Read-only view of all collections currently loaded from MongoDB
+                  </CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <pre className="bg-slate-950 text-slate-100 text-[11px] leading-relaxed p-4 rounded-lg overflow-auto max-h-[420px] border border-slate-800">
+                    {JSON.stringify({ services, prices, blogs, contact, consultations }, null, 2)}
+                  </pre>
+                </CardContent>
+              </Card>
+            </div>
+          )}
+
+          {/* TAB 9: SECURITY */}
           {activeTab === 'security' && (
             <div className="space-y-6">
               <div>

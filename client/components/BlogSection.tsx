@@ -127,10 +127,10 @@ export const BlogSection: React.FC<BlogSectionProps> = ({ blogs }) => {
                     {post.category}
                   </div>
                   <div className="absolute bottom-3 left-3 right-3">
-                    <span className="text-[10px] font-semibold text-orange-400 uppercase tracking-wider block">
+                    <span className="text-[10px] font-semibold text-orange-400 uppercase tracking-wider block mb-0.5">
                       {post.date}
                     </span>
-                    <h3 className="text-white font-bold text-sm leading-snug line-clamp-1">
+                    <h3 className="text-white font-bold text-sm leading-snug line-clamp-2 min-h-[2.5rem] flex items-end">
                       {post.title}
                     </h3>
                   </div>

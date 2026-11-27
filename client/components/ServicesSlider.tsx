@@ -160,24 +160,14 @@ export const ServicesSlider: React.FC<ServicesSliderProps> = ({
                     }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
-                  {service.badge && (
-                    <span className="absolute top-3 right-3 bg-orange-600 text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-wider shadow">
-                      {service.badge}
-                    </span>
-                  )}
                 </div>
 
                 <div className="p-6 flex-1 flex flex-col">
-                  <div className="flex items-center gap-3 mb-3">
-                    <div className="w-10 h-10 rounded-full bg-orange-600 flex items-center justify-center text-white shrink-0 shadow-md shadow-orange-600/20 group-hover:scale-110 transition-transform">
-                      {renderIcon(service.icon)}
-                    </div>
-                    <h3 className="font-bold text-slate-900 text-base leading-snug group-hover:text-orange-600 transition-colors">
-                      {service.title}
-                    </h3>
-                  </div>
+                  <h3 className="font-bold text-slate-900 text-base leading-snug line-clamp-2 min-h-[2.75rem] mb-3 group-hover:text-orange-600 transition-colors">
+                    {service.title}
+                  </h3>
 
-                  <p className="text-xs text-slate-600 leading-relaxed mb-6 flex-1">
+                  <p className="text-xs text-slate-600 leading-relaxed mb-6 flex-1 line-clamp-3">
                     {service.shortDesc}
                   </p>
 

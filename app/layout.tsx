@@ -2,9 +2,11 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Malik Scrap Metal Buyers | We Buy Industrial & Commercial Scrap Metal',
-  description: 'Licensed scrap metal buyers in Dubai & UAE. Top cash rates paid for copper wire, brass, aluminum, stainless steel, HMS steel, catalytic converters, batteries, and demolition scrap. Free roll-off bin drop-off and prompt on-site pickup.',
+  title: 'Malik Scrap Metal Buyers',
+  description: 'Sell scrap metal in Dubai for top cash prices. We buy copper, brass, aluminum, steel and industrial scrap with free pickup and fast payment.',
   keywords: 'scrap metal buyers, buy scrap copper, sell scrap metal Dubai, industrial scrap buyers UAE, cash for scrap metal, scrap battery buyers, stainless steel scrap purchase, commercial roll off scrap container, Dubai scrap yard',
+  metadataBase: new URL('https://dubaiscrap.store'),
+  alternates: { canonical: '/' },
   icons: {
     icon: [
       { url: '/favicon.ico' },
@@ -19,8 +21,9 @@ export const metadata: Metadata = {
     ],
   },
   openGraph: {
-    title: 'Malik Scrap Metal Buyers | Top Cash Rates for All Scrap Metal',
-    description: 'We purchase all types of scrap metal: copper, brass, aluminum, steel, high-temp alloys, and batteries with instant digital weighbridge payout.',
+    title: 'Malik Scrap Metal Buyers',
+    description: 'Sell scrap metal in Dubai for top cash prices. We buy copper, brass, aluminum, steel and industrial scrap with free pickup and fast payment.',
+    url: 'https://dubaiscrap.store',
     type: 'website',
   },
 };

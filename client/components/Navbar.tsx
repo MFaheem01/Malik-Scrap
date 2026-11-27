@@ -24,10 +24,10 @@ export const Navbar: React.FC<NavbarProps> = ({ contact, onRequestQuote, activeS
 
   const navLinks = [
     { name: 'Home', href: '/' },
-    { name: 'About', href: '/#about' },
+    { name: 'About Us', href: '/about' },
     { name: 'Scrap We Buy', href: '/services' },
     { name: 'Blog & Guides', href: '/blog' },
-    { name: 'Location', href: '/#location' },
+    { name: 'Location', href: '/location' },
   ];
 
   const handleCtaClick = () => {
@@ -65,8 +65,10 @@ export const Navbar: React.FC<NavbarProps> = ({ contact, onRequestQuote, activeS
               const isActive =
                 (link.href === '/' && activeSection === 'home') ||
                 (link.href.startsWith('/#') && activeSection === link.href.substring(2)) ||
+                (link.href === '/about' && activeSection === 'about') ||
                 (link.href === '/services' && activeSection === 'services') ||
-                (link.href === '/blog' && activeSection === 'blog');
+                (link.href === '/blog' && activeSection === 'blog') ||
+                (link.href === '/location' && activeSection === 'location');
 
               return (
                 <Link

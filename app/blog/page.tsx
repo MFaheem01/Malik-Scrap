@@ -154,7 +154,7 @@ export default function BlogPage() {
                           {post.author.split(',')[0]}
                         </span>
                       </div>
-                      <h3 className="text-lg font-bold text-white drop-shadow-xs leading-snug line-clamp-2">
+                      <h3 className="text-lg font-bold text-white drop-shadow-xs leading-snug line-clamp-2 min-h-[3.1rem] flex items-end">
                         {post.title}
                       </h3>
                     </div>
