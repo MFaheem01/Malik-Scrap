@@ -28,7 +28,7 @@
     "username": "malikrashid",
     "password": "$2b$12$P6k1w3Jc.Mk2fXU9wsK6Q.LFF088gnCjqFh3Du2TQyUWAJmfk944u",
     "isHashed": true,
-    "lastLogin": "2026-11-27T11:13:48.414Z",
+    "lastLogin": "2026-11-28T12:58:04.691Z",
     "_id": "main"
   },
   "services": [
@@ -40,8 +40,8 @@
       "description": "Sell your copper scrap in Dubai to trusted scrap buyers. We purchase Millberry copper, insulated copper wires, electrical cables, copper coils, radiators, and busbars. Our team provides professional XRF testing, competitive market rates, accurate weighing, and prompt cash or bank payments.",
       "icon": "Hammer",
       "image": "https://utfs.io/f/eJ0GItCtCju0lOrFNCo5CkpHRaij60FdKGf9VJ7vyLDSsrTq",
-      "badge": "We Buy Copper Wire, Cables & Millberry Scrap in Dubai",
-      "highlight": ""
+      "badge": "",
+      "highlight": "We Buy Copper Wire, Cables & Millberry Scrap in Dubai"
     },
     {
       "id": "srv-1795777776360",
@@ -51,8 +51,8 @@
       "description": "We purchase all types of ferrous metal scrap, including structural steel, heavy metal scrap, industrial iron, steel beams, and fabrication waste. We work with construction companies, demolition contractors, workshops, and manufacturing facilities, offering bulk collection, certified weighing, and competitive scrap prices.",
       "icon": "Hammer",
       "image": "https://utfs.io/f/eJ0GItCtCju0OreFFLXnairTsF2eOXtK8BNHlG5yoIc19ghj",
-      "badge": "We Buy Ferrous Metal & Structural Steel Scrap in Dubai",
-      "highlight": ""
+      "badge": "",
+      "highlight": "We Buy Ferrous Metal & Structural Steel Scrap in Dubai"
     },
     {
       "id": "srv-1795777849298",
@@ -62,30 +62,85 @@
       "description": "Looking to sell used commercial chillers or HVAC equipment in Dubai? We purchase decommissioned cooling towers, industrial chillers, air conditioning systems, compressors, and commercial refrigeration equipment. Our team handles equipment dismantling, safe removal, transportation, and on-site weighing for a smooth scrap-selling process.",
       "icon": "Hammer",
       "image": "https://utfs.io/f/eJ0GItCtCju0M07C04JgpehEbc0UoYPn2FOayWd45SjkRiuN",
-      "badge": "We Buy Commercial Chillers & HVAC Equipment in Dubai",
-      "highlight": ""
+      "badge": "",
+      "highlight": "We Buy Commercial Chillers & HVAC Equipment in Dubai"
     },
     {
       "id": "srv-1795778125799",
       "title": "Industrial Electrical Cables & Transformers",
       "category": "ELECTRICAL SCRAP",
-      "shortDesc": "We Buy Industrial Electrical Cables & Transformers in Dubai",
+      "shortDesc": "Accurate metal recovery assessment with certified weighing and prompt payment",
       "description": "We buy industrial electrical scrap, including copper cables, aluminum wires, electrical transformers, power cables, and cable reels. Whether you have complete cable assemblies, loose wires, or industrial electrical equipment, we provide accurate metal recovery assessments, competitive scrap rates, and prompt collection across Dubai.",
       "icon": "Hammer",
       "image": "https://utfs.io/f/eJ0GItCtCju0QQWUidbX9uv7sdjfZcqwk2MRHmlOzaVopWPL",
-      "badge": "We Buy Industrial Electrical Cables & Transformers in Dubai",
-      "highlight": "Accurate metal recovery assessment with certified weighing and prompt payment"
+      "badge": "",
+      "highlight": "We Buy Industrial Electrical Cables & Transformers in Dubai"
     },
     {
       "id": "srv-1795778275454",
       "title": "Aluminum Extrusions, Sheets & Alloys",
       "category": "ALLOY SCRAP",
       "shortDesc": "We Buy Aluminum Extrusions, Sheets & Alloy Scrap in Dubai",
-      "description": "We Buy Aluminum Extrusions, Sheets & Alloy Scrap in Dubai",
+      "description": "Turn your aluminum production waste into valuable returns. We purchase aluminum extrusions, aluminum sheets, alloy scrap, industrial offcuts, and manufacturing leftovers. We serve fabrication workshops, CNC machine shops, extrusion plants, and industrial facilities with flexible collection schedules, accurate material grading, and competitive aluminum scrap prices.",
       "icon": "Hammer",
       "image": "https://utfs.io/f/eJ0GItCtCju0pyaWnVkOVvAFhat0NxWLu6CTn2MYJ5IOkbzs",
-      "badge": "We Buy",
+      "badge": "",
       "highlight": "Competitive aluminum scrap rates for manufacturers with flexible collection."
+    },
+    {
+      "id": "srv-1795779403320",
+      "title": "Brass Valves, Bronze & Plumbing Scrap",
+      "category": "BRASS & BRONZE",
+      "shortDesc": "Accurate metal composition testing for competitive brass and bronze prices.",
+      "description": "Sell your brass and bronze scrap to reliable buyers in Dubai. We purchase brass valves, bronze fittings, plumbing components, brass solids, metal cuttings, and mixed plumbing scrap. Our advanced XRF testing helps identify metal composition and assess material value, ensuring transparent pricing, accurate weighing, and reliable settlement.",
+      "icon": "Hammer",
+      "image": "https://utfs.io/f/eJ0GItCtCju0PPrmVLZRoy7GIOTrax0pdALJDB4mMncgj5zh",
+      "badge": "",
+      "highlight": "We Buy Brass Valves, Bronze & Plumbing Scrap in Dubai"
+    },
+    {
+      "id": "srv-1795779496335",
+      "title": "Electric Motors, Alternators & Dynamos",
+      "category": "MOTORS & GENERATORS",
+      "shortDesc": "Competitive copper recovery valuation for all types of industrial electric motors",
+      "description": "We buy electric motors, industrial generators, alternators, and dynamos in Dubai at competitive scrap prices. Whether you have working, damaged, burned-out, or dismantled motors, our team evaluates copper windings and recoverable metals to determine their scrap value. We offer bulk purchasing, convenient collection, accurate weighing, and prompt payment.",
+      "icon": "Hammer",
+      "image": "https://utfs.io/f/eJ0GItCtCju04l02pOSLF0aVqM7cykle6f8HzSbUTg9hDsxK",
+      "badge": "",
+      "highlight": "We Buy Electric Motors, Alternators & Dynamos in Dubai"
+    },
+    {
+      "id": "srv-1795779569602",
+      "title": "Industrial Lead-Acid & Telecom Batteries",
+      "category": "BATTERY RECYCLING",
+      "shortDesc": "Responsible industrial battery collection with compliant handling and competitive payouts.",
+      "description": "We purchase used industrial lead-acid batteries, telecom backup batteries, UPS batteries, and commercial battery units in Dubai. Our battery collection and recycling services support warehouses, telecom facilities, factories, and commercial operations. We prioritize compliant handling, safe transportation, responsible recycling, and transparent pricing for bulk battery collections.",
+      "icon": "Hammer",
+      "image": "https://utfs.io/f/eJ0GItCtCju0JsbUutzKfF3Y92CZ5Mnjlsyu6IaqtikLPrNx",
+      "badge": "",
+      "highlight": "We Buy Industrial Lead-Acid & Telecom Batteries in Dubai"
+    },
+    {
+      "id": "srv-1795779679907",
+      "title": "Plant Decommissioning & Demolition Scrap Purchase",
+      "category": "INDUSTRIAL BUYOUT",
+      "shortDesc": "Complete industrial site clearance with professional dismantling and scrap recovery.",
+      "description": "Planning an industrial plant shutdown or factory demolition in Dubai? We provide industrial scrap purchasing, plant dismantling, machinery removal, and complete site clearance services. Our experienced teams handle recoverable metals, heavy equipment, structural steel, industrial machinery, and electrical scrap, with organized dismantling, material recovery, and site cleanup.",
+      "icon": "Hammer",
+      "image": "https://utfs.io/f/eJ0GItCtCju0zwy2IL9Wd1kg2wGhxUq4BY5KvRuysbP6C7ai",
+      "badge": "",
+      "highlight": "Plant Decommissioning & Industrial Demolition Scrap Buyers in Dubai"
+    },
+    {
+      "id": "srv-1795779771723",
+      "title": "Free Roll-Off Scrap Bin Placement & Logistics",
+      "category": "LOGISTICS & COLLECTION",
+      "shortDesc": "Convenient scrap bin placement with scheduled and on-demand collection.",
+      "description": "Simplify industrial scrap management with our roll-off scrap bin rental and collection services in Dubai. We provide convenient scrap containers for factories, construction sites, warehouses, and manufacturing facilities. Schedule a pickup when your container is full, and our team handles collection, transportation, certified weighing, and transparent settlement to keep your operations running smoothly",
+      "icon": "Hammer",
+      "image": "https://utfs.io/f/eJ0GItCtCju0WaLmMBhiU3D1cJdjGqV8oErtLxQbmysH94nC",
+      "badge": "",
+      "highlight": "Free Roll-Off Scrap Bin Placement & Collection in Dubai"
     }
   ],
   "blogs": [
@@ -193,6 +248,196 @@
     }
   ],
   "consultations": [
+    {
+      "id": "lead-1795953817914",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "message notification check",
+      "date": "2026-11-29 12:03",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795953738094",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "message notification check",
+      "date": "2026-11-29 12:02",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795953726498",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "message notification check",
+      "date": "2026-11-29 12:02",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795953657010",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "wejkfherherheeru",
+      "date": "2026-11-29 12:00",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795953290241",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "138353",
+      "date": "2026-11-29 11:54",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795952795643",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "enay efcm cwsi ayf",
+      "date": "2026-11-29 11:46",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795952237780",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "message notification check",
+      "date": "2026-11-29 11:37",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795951917067",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "message notification check",
+      "date": "2026-11-29 11:31",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795951896886",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "message notification check",
+      "date": "2026-11-29 11:31",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795951035620",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "qwgdwjegwuegfeu",
+      "date": "2026-11-29 11:17",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795950751995",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "message notification check",
+      "date": "2026-11-29 11:12",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795873794706",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "jbjjhwuwe",
+      "date": "2026-11-28 13:49",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795873697003",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "erkjeriuiutrgui",
+      "date": "2026-11-28 13:48",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795873300916",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "kjhweue",
+      "date": "2026-11-28 13:41",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795873143782",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "wekfjhekhefieu",
+      "date": "2026-11-28 13:39",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795872788706",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "wekfjhekhefieu",
+      "date": "2026-11-28 13:33",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795872702659",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "wekjhweueiheruerui",
+      "date": "2026-11-28 13:31",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795870755327",
+      "name": "Dr. Saeed Bin Talib",
+      "email": "Saeed@example.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap Metal - Valuation & Offer Request",
+      "message": "iuweuify34ur3uy3u34yu34787tr387y3r87",
+      "date": "2026-11-28 12:59",
+      "status": "New"
+    },
+    {
+      "id": "lead-1795780966498",
+      "name": "M Faheem",
+      "email": "oyit8t@gmail.com",
+      "phone": "03154937411",
+      "subject": "Sell Scrap: Ferrous Metal & Structural Steel Scrap",
+      "message": "iuukgv",
+      "date": "2026-11-27 12:02",
+      "status": "In Progress"
+    },
     {
       "id": "lead-1794401940406",
       "name": "M Faheem",

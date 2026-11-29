@@ -1,21 +1,24 @@
 import nodemailer from 'nodemailer';
 
-const smtpHost = process.env.SMTP_HOST || 'smtp.gmail.com';
-const smtpPort = Number(process.env.SMTP_PORT) || 465;
-const smtpSecure = process.env.SMTP_SECURE !== 'false';
-const smtpUser = process.env.SMTP_USER || 'oyit8t@gmail.com';
-const smtpPass = (process.env.SMTP_PASS || 'ljmf fifi bzgg fqvf').replace(/\s+/g, '');
-const notificationEmail = process.env.NOTIFICATION_EMAIL || 'oyit8t@gmail.com';
+/** Read SMTP config fresh at call time — never at module load — so Vercel env vars are always used */
+function getSmtpConfig() {
+  return {
+    host: process.env.SMTP_HOST || 'smtp.gmail.com',
+    port: Number(process.env.SMTP_PORT) || 465,
+    secure: process.env.SMTP_SECURE !== 'false',
+    user: process.env.SMTP_USER!,
+    pass: process.env.SMTP_PASS!,
+    notificationEmail: process.env.NOTIFICATION_EMAIL || process.env.SMTP_USER!,
+  };
+}
 
-export function createMailTransporter() {
+function createMailTransporter() {
+  const cfg = getSmtpConfig();
   return nodemailer.createTransport({
-    host: smtpHost,
-    port: smtpPort,
-    secure: smtpSecure,
-    auth: {
-      user: smtpUser,
-      pass: smtpPass,
-    },
+    host: cfg.host,
+    port: cfg.port,
+    secure: cfg.secure,
+    auth: { user: cfg.user, pass: cfg.pass },
   });
 }
 
@@ -32,6 +35,12 @@ export interface LeadEmailPayload {
  * Send notification email when a user submits a scrap purchase inquiry
  */
 export async function sendLeadNotifications(payload: LeadEmailPayload): Promise<boolean> {
+  const cfg = getSmtpConfig();
+  if (!cfg.user || !cfg.pass) {
+    console.error('[Email] SMTP_USER or SMTP_PASS env var is missing — cannot send email');
+    return false;
+  }
+
   try {
     const transporter = createMailTransporter();
 
@@ -86,8 +95,8 @@ export async function sendLeadNotifications(payload: LeadEmailPayload): Promise<
     `;
 
     await transporter.sendMail({
-      from: `"Malik Scrap Alert" <${smtpUser}>`,
-      to: notificationEmail,
+      from: `"Malik Scrap Alert" <${cfg.user}>`,
+      to: cfg.notificationEmail,
       subject: `🔥 New Scrap Inquiry: ${payload.subject || payload.name}`,
       html: adminHtml,
     });
@@ -123,7 +132,7 @@ export async function sendLeadNotifications(payload: LeadEmailPayload): Promise<
       `;
 
       await transporter.sendMail({
-        from: `"Malik Scrap Metal Buyers" <${smtpUser}>`,
+        from: `"Malik Scrap Metal Buyers" <${cfg.user}>`,
         to: payload.email,
         subject: `We Received Your Scrap Inquiry — Malik Scrap Metal Buyers`,
         html: customerHtml,

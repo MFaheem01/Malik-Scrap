@@ -61,10 +61,12 @@ export async function POST(req: NextRequest) {
     db.consultations.unshift(newLead);
     await writeDb(db);
 
-    // Send NodeMailer notifications to oyit8t@gmail.com and the client
-    sendLeadNotifications(newLead).catch((err) => {
-      console.warn('[NodeMailer] Background email notification failed:', err);
-    });
+    // Await email so Vercel serverless doesn't terminate before it sends
+    try {
+      await sendLeadNotifications(newLead);
+    } catch (emailErr) {
+      console.warn('[Email] Notification failed (lead still saved):', emailErr);
+    }
 
     return NextResponse.json({ success: true, lead: newLead }, { status: 201, headers: securityHeaders });
   } catch {
